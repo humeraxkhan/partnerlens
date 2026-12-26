@@ -1,0 +1,14 @@
+body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: #f5f7fa; color: #17202e; }
+.page { max-width: 1180px; margin: 0 auto; padding: 18px 24px 110px; }
+h1 { margin: 0; font-size: 26px; } h3 { margin: 18px 0 8px; }
+.sub { color: #5b6678; margin: 4px 0 14px; }
+.cards { display: flex; gap: 12px; margin: 14px 0; flex-wrap: wrap; }
+.card { background: white; border: 1px solid #e1e6ee; border-radius: 10px; padding: 12px 18px; min-width: 180px; }
+.card b { display: block; font-size: 22px; } .card span { color: #5b6678; font-size: 13px; }
+.panel { background: white; border: 1px solid #e1e6ee; border-radius: 10px; padding: 14px 18px; margin-top: 12px; }
+.alert { background: #fff1f0; border: 1px solid #f1a39c; color: #8a1c12; border-radius: 8px; padding: 10px 14px; margin: 6px 0; font-weight: 600; }
+.askrow { display: flex; gap: 8px; } .askrow input { flex: 1; padding: 11px; font-size: 15px; border: 1px solid #c3ccda; border-radius: 8px; }
+button { background: #1f4e79; color: white; border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer; }
+.chip { background: #e8eef6; color: #1f4e79; margin: 8px 6px 0 0; font-size: 13px; }
+pre { background: #101826; color: #d8e3f5; padding: 10px; border-radius: 8px; white-space: pre-wrap; font-size: 12px; }
+.answer { font-size: 17px; line-height: 1.5; }
