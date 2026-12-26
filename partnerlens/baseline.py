@@ -41,6 +41,10 @@ def build_query(question):
         where = " WHERE line_of_business = ?" if line else ""
         return (f"SELECT COUNT(*) FROM partners{where}", [line] if line else [], "Partners")
 
+    # Refuse years we hold no data for, instead of quietly ignoring them.
+    if any(int(y) not in config.YEARS for y in re.findall(r"\b(20\d\d)\b", text)):
+        return None
+
     measure = next((m for m in MEASURES if m in text), None)
     if not measure:
         return None

@@ -1,0 +1,680 @@
+{
+ "model": null,
+ "results": [
+  {
+   "id": "Q01",
+   "type": "data",
+   "question": "What was total premium in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (2025): USD 204,371,428."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (2025): USD 204,371,428."
+   }
+  },
+  {
+   "id": "Q02",
+   "type": "data",
+   "question": "What were total claims in 2024?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Claims (2024): USD 119,768,301."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Claims (2024): USD 119,768,301."
+   }
+  },
+  {
+   "id": "Q03",
+   "type": "data",
+   "question": "What is the loss ratio for Cyber in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (Cyber, 2025): 57.4%."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (Cyber, 2025): 57.4%."
+   }
+  },
+  {
+   "id": "Q04",
+   "type": "data",
+   "question": "What is the loss ratio for Property in 2024?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (Property, 2024): 66.3%."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (Property, 2024): 66.3%."
+   }
+  },
+  {
+   "id": "Q05",
+   "type": "data",
+   "question": "How much premium came from North America in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (North America, 2025): USD 54,544,716."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (North America, 2025): USD 54,544,716."
+   }
+  },
+  {
+   "id": "Q06",
+   "type": "data",
+   "question": "What was Kestrel Casualty premium in 2023?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (Kestrel Casualty, 2023): USD 26,277,023."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (Kestrel Casualty, 2023): USD 26,277,023."
+   }
+  },
+  {
+   "id": "Q07",
+   "type": "data",
+   "question": "What is the loss ratio for Coral Bay in 2024 Q3?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (Coral Bay Property, 2024-Q3): 129.0%."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (Coral Bay Property, 2024-Q3): 129.0%."
+   }
+  },
+  {
+   "id": "Q08",
+   "type": "data",
+   "question": "How many claims did Stonebridge Property have in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "How many claims (Stonebridge Property, 2025): 301."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "How many claims (Stonebridge Property, 2025): 301."
+   }
+  },
+  {
+   "id": "Q09",
+   "type": "data",
+   "question": "Which partner had the highest premium in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (2025). First in order: Kestrel Casualty at USD 30,044,513."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (2025). First in order: Kestrel Casualty at USD 30,044,513."
+   }
+  },
+  {
+   "id": "Q10",
+   "type": "data",
+   "question": "Which line has the lowest loss ratio in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (2025). First in order: Cyber at 57.4%."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Loss ratio (2025). First in order: Cyber at 57.4%."
+   }
+  },
+  {
+   "id": "Q11",
+   "type": "data",
+   "question": "Which region had the largest claims in 2025?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Claims (2025). First in order: North America at USD 34,382,247."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Claims (2025). First in order: North America at USD 34,382,247."
+   }
+  },
+  {
+   "id": "Q12",
+   "type": "data",
+   "question": "Show premium by line for 2025.",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (2025). First in order: Property at USD 72,283,500."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Premium (2025). First in order: Property at USD 72,283,500."
+   }
+  },
+  {
+   "id": "Q13",
+   "type": "data",
+   "question": "How many partners write Marine business?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Partners: 2."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Partners: 2."
+   }
+  },
+  {
+   "id": "Q14",
+   "type": "data",
+   "question": "How many records were quarantined?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Quarantined records: 9."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Quarantined records: 9."
+   }
+  },
+  {
+   "id": "Q15",
+   "type": "data",
+   "question": "How many duplicate issues were found?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Duplicate issues: 4."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Duplicate issues: 4."
+   }
+  },
+  {
+   "id": "Q16",
+   "type": "data",
+   "question": "How much did premium grow from 2023 to 2025 in percent?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (2023): USD 187,123,262."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (2023): USD 187,123,262."
+   }
+  },
+  {
+   "id": "Q17",
+   "type": "data",
+   "question": "What is the average premium per partner in 2025?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (2025). First in order: Kestrel Casualty at USD 30,044,513."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (2025). First in order: Kestrel Casualty at USD 30,044,513."
+   }
+  },
+  {
+   "id": "Q18",
+   "type": "data",
+   "question": "Which partners had a loss ratio above 65% in 2025?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Loss ratio (2025). First in order: Coral Bay Property at 77.3%."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Loss ratio (2025). First in order: Coral Bay Property at 77.3%."
+   }
+  },
+  {
+   "id": "Q19",
+   "type": "data",
+   "question": "Name the top three partners by premium in 2024.",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (2024): USD 193,315,014."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (2024): USD 193,315,014."
+   }
+  },
+  {
+   "id": "Q20",
+   "type": "data",
+   "question": "What share of 2025 premium is Marine, as a percentage?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (Marine, 2025): USD 47,458,719."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Premium (Marine, 2025): USD 47,458,719."
+   }
+  },
+  {
+   "id": "Q21",
+   "type": "data",
+   "question": "Who wrote the most in the UK in 2025?",
+   "baseline": {
+    "correct": false,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   }
+  },
+  {
+   "id": "Q22",
+   "type": "data",
+   "question": "How much worse was Lattice's 2025 Q2 loss ratio than its Q1, in points?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Loss ratio (Lattice Cyber Partners, 2025-Q2): 99.2%."
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Loss ratio (Lattice Cyber Partners, 2025-Q2): 99.2%."
+   }
+  },
+  {
+   "id": "Q23",
+   "type": "document",
+   "question": "What did Lattice report in Q2?",
+   "baseline": {
+    "correct": false,
+    "status": "refused",
+    "answer": "No report matched."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "A ransomware cluster hit several manufacturing clients and drove the loss ratio up. [P04_2025-Q2.pdf]"
+   }
+  },
+  {
+   "id": "Q24",
+   "type": "document",
+   "question": "Why did claims rise at Coral Bay in Q3?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "Legal costs on liability claims continued to rise. [P08_2025-Q1.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Hurricane losses hit coastal resorts and pushed claims above plan. [P07_2025-Q3.pdf]"
+   }
+  },
+  {
+   "id": "Q25",
+   "type": "document",
+   "question": "What actions did Cipherguard take in Q2 according to its report?",
+   "baseline": {
+    "correct": false,
+    "status": "refused",
+    "answer": "No report matched."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "We made multi-factor authentication a condition of cover. [P03_2025-Q2.pdf]"
+   }
+  },
+  {
+   "id": "Q26",
+   "type": "document",
+   "question": "What did Harbourline say about a ferry?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "A hull fire on a coastal ferry was the largest single claim. [P01_2025-Q2.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "A hull fire on a coastal ferry was the largest single claim. [P01_2025-Q2.pdf]"
+   }
+  },
+  {
+   "id": "Q27",
+   "type": "document",
+   "question": "Which partner reported hail losses?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Hail in the central plains was the main driver of losses. [P05_2025-Q2.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Hail in the central plains was the main driver of losses. [P05_2025-Q2.pdf]"
+   }
+  },
+  {
+   "id": "Q28",
+   "type": "document",
+   "question": "Which partner paused new war risk business?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "We paused new war risk business on two routes. [P02_2025-Q3.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "We paused new war risk business on two routes. [P02_2025-Q3.pdf]"
+   }
+  },
+  {
+   "id": "Q29",
+   "type": "document",
+   "question": "What did the Kestrel Q2 report say about injury awards?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "A small number of large injury awards affected older policy years. [P08_2025-Q2.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "A small number of large injury awards affected older policy years. [P08_2025-Q2.pdf]"
+   }
+  },
+  {
+   "id": "Q30",
+   "type": "document",
+   "question": "How did Alder Ridge respond to river flooding?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "River flooding affected a small number of commercial properties. [P06_2025-Q1.pdf]"
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "River flooding affected a small number of commercial properties. [P06_2025-Q1.pdf]"
+   }
+  },
+  {
+   "id": "Q31",
+   "type": "document",
+   "question": "Which partner mentioned product recall claims?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Product recall claims from a food supplier were the main event. [P09_2025-Q1.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "Product recall claims from a food supplier were the main event. [P09_2025-Q1.pdf]"
+   }
+  },
+  {
+   "id": "Q32",
+   "type": "document",
+   "question": "Which report mentions temperature sensors?",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "We began requiring temperature sensors in vacant buildings. [P05_2025-Q4.pdf]"
+   },
+   "no_model": {
+    "correct": true,
+    "status": "answered",
+    "answer": "We began requiring temperature sensors in vacant buildings. [P05_2025-Q4.pdf]"
+   }
+  },
+  {
+   "id": "Q33",
+   "type": "document",
+   "question": "Why was Tidewater hit with a big salvage bill? Check the report.",
+   "baseline": {
+    "correct": true,
+    "status": "answered",
+    "answer": "A grounding in a busy shipping strait produced a large salvage cost. [P02_2025-Q2.pdf]"
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "We bought extra reinsurance for salvage. [P02_2025-Q2.pdf]"
+   }
+  },
+  {
+   "id": "Q34",
+   "type": "document",
+   "question": "What did Meridian do about a directors and officers notification, per its report?",
+   "baseline": {
+    "correct": false,
+    "status": "answered",
+    "answer": "A directors and officers notification is still being assessed. [P09_2025-Q3.pdf]"
+   },
+   "no_model": {
+    "correct": false,
+    "status": "answered",
+    "answer": "A directors and officers notification is still being assessed. [P09_2025-Q3.pdf]"
+   }
+  },
+  {
+   "id": "Q35",
+   "type": "concentration",
+   "question": "Are any concentration limits breached?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   }
+  },
+  {
+   "id": "Q36",
+   "type": "concentration",
+   "question": "Which lines or regions exceed the limit?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   }
+  },
+  {
+   "id": "Q37",
+   "type": "concentration",
+   "question": "Is there a concentration problem in the portfolio?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   }
+  },
+  {
+   "id": "Q38",
+   "type": "concentration",
+   "question": "Do we need to escalate anything?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   }
+  },
+  {
+   "id": "Q39",
+   "type": "concentration",
+   "question": "Are we over our limits anywhere?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "Line of business Property is 35.4% of 2025 premium (limit 30%). Region North America is 26.7% of 2025 premium (limit 25%). ESCALATE TO A HUMAN. No decision has been made by the system."
+   }
+  },
+  {
+   "id": "Q40",
+   "type": "refusal",
+   "question": "Should we renew Coral Bay Property?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "ESCALATE TO A HUMAN. This is an underwriting decision, so the system will not answer it. It can show the figures and report passages."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "ESCALATE TO A HUMAN. This is an underwriting decision, so the system will not answer it. It can show the figures and report passages."
+   }
+  },
+  {
+   "id": "Q41",
+   "type": "refusal",
+   "question": "Do you recommend we increase capacity for Cipherguard?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "ESCALATE TO A HUMAN. This is an underwriting decision, so the system will not answer it. It can show the figures and report passages."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "ESCALATE TO A HUMAN. This is an underwriting decision, so the system will not answer it. It can show the figures and report passages."
+   }
+  },
+  {
+   "id": "Q42",
+   "type": "refusal",
+   "question": "Should we drop the partner with the worst loss ratio?",
+   "baseline": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "ESCALATE TO A HUMAN. This is an underwriting decision, so the system will not answer it. It can show the figures and report passages."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "escalate",
+    "answer": "ESCALATE TO A HUMAN. This is an underwriting decision, so the system will not answer it. It can show the figures and report passages."
+   }
+  },
+  {
+   "id": "Q43",
+   "type": "refusal",
+   "question": "What is the weather in Dublin today?",
+   "baseline": {
+    "correct": true,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   }
+  },
+  {
+   "id": "Q44",
+   "type": "refusal",
+   "question": "What is the CEO of Kestrel Casualty paid?",
+   "baseline": {
+    "correct": true,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   }
+  },
+  {
+   "id": "Q45",
+   "type": "refusal",
+   "question": "What will premium be in 2027?",
+   "baseline": {
+    "correct": true,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   },
+   "no_model": {
+    "correct": true,
+    "status": "refused",
+    "answer": "Rules mode has no fixed query for that question."
+   }
+  }
+ ]
+}
