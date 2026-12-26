@@ -1,0 +1,10 @@
+partner_id,partner_name,line_of_business,home_currency
+P01,Harbourline Marine,Marine,GBP
+P02,Tidewater Specialty,Marine,USD
+P03,Cipherguard Underwriting,Cyber,USD
+P04,Lattice Cyber Partners,Cyber,EUR
+P05,Stonebridge Property,Property,USD
+P06,Alder Ridge Risk,Property,GBP
+P07,Coral Bay Property,Property,USD
+P08,Kestrel Casualty,Casualty,USD
+P09,Meridian Liability,Casualty,EUR

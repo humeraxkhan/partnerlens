@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+# Built files. `python -m partnerlens.build` recreates them.
+data/*.db
+logs/
